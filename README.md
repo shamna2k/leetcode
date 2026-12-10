@@ -23,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shamna2k/leetcode/tree/master/0009-palindrome-number) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/shamna2k/leetcode/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
